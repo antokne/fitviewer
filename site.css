@@ -108,6 +108,15 @@ h1, h2, h3 {
 .store-badge:hover { transform: translateY(-2px); }
 .store-badge img { height: 54px; width: auto; }
 
+.beta {
+	margin: 16px 0 0;
+	font-size: 0.95rem;
+	color: var(--muted);
+}
+
+.beta a { font-weight: 600; }
+.beta a::after { content: " →"; }
+
 .hero-shot {
 	max-width: 1000px;
 	margin: 48px auto 0;
